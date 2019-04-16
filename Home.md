@@ -7,6 +7,7 @@
 - [three inspector chrome extension](https://chrome.google.com/webstore/detail/threejs-inspector/dnhjfclbfhcbcdfpjaeacomhbdfjbebi?hl=en)
 - [shader editor chrome extension](https://chrome.google.com/webstore/detail/threejs-editor-extension/fbgbekpggeldiacgjkacbkkcbjhmakea/)
 - [Three's own webeditor](https://threejs.org/editor/)
+- [Vectary paid webeditor](https://www.vectary.com/)
 
 **Interesting**
 - [Dom rendering](https://www.youtube.com/watch?v=9oGQucDOaoY&feature=youtu.be)
