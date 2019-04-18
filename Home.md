@@ -25,3 +25,6 @@
 **Other**
 - [three forum](https://discourse.threejs.org/)
 - [tests](https://stemkoski.github.io/Three.js/)
+
+**Code snippets**
+- [animating alpha map](https://codepen.io/PierfrancescoSoffritti/pen/wobPVJ?editors=1010)
