@@ -9,6 +9,7 @@
 - [Three's own webeditor](https://threejs.org/editor/)
 - [Vectary paid webeditor](https://www.vectary.com/)
 - [Node based Material editor](http://sea3d.poonya.com/flow/)
+- [Material tool](https://www.clicktorelease.com/code/spherical-normal-mapping/#)
 
 **Interesting**
 - [Dom rendering](https://www.youtube.com/watch?v=9oGQucDOaoY&feature=youtu.be)
