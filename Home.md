@@ -28,3 +28,6 @@
 
 **Code snippets**
 - [animating alpha map](https://codepen.io/PierfrancescoSoffritti/pen/wobPVJ?editors=1010)
+
+**Free models**
+- [Free3D](https://free3d.com/)
