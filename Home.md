@@ -21,6 +21,7 @@
 - [Awwwards collection](https://www.awwwards.com/awwwards/collections/three-js)
 - [Sticky image](https://tympanus.net/codrops/2019/04/10/how-to-create-a-sticky-image-effect-with-three-js/)
 - [Rise of shaders](https://www.awwwards.com/the-rise-of-shaders-filters-and-effects-in-web-projects.html)
+- [Case study Orano](https://www.awwwards.com/orano-from-immersive-garden-wins-site-of-the-month-novemeber.html)
 
 **Other**
 - [three forum](https://discourse.threejs.org/)
